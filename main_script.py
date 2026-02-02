@@ -1,5 +1,5 @@
 def test_func(a,b):
-    c= a+b
-    return c
+    d= a+b
+    return d
 
-    
+sum= test_func(3,4)
